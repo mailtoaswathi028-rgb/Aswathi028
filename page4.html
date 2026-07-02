@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Final Surprise</title>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Quicksand&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(-45deg, #ff758c, #ff7eb3, #a18cd1, #fbc2eb);
+            background-size: 400% 400%;
+            animation: gradientMove 10s ease infinite;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            font-family: 'Quicksand', sans-serif;
+            overflow: hidden;
+        }
+
+        @keyframes gradientMove {
+            0% {background-position: 0% 50%;}
+            50% {background-position: 100% 50%;}
+            100% {background-position: 0% 50%;}
+        }
+
+        /* Box */
+        .box {
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(12px);
+            padding: 40px 50px;
+            border-radius: 25px;
+            text-align: center;
+            box-shadow: 0 0 40px rgba(255,105,180,0.6);
+            animation: zoomIn 1.5s ease;
+        }
+
+        /* Message */
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 55px;
+            color: #fff;
+            text-shadow: 0 0 20px rgba(255,255,255,0.8);
+            margin-bottom: 30px;
+            animation: glowText 2s infinite alternate;
+        }
+
+        /* Button */
+        button {
+            padding: 14px 35px;
+            font-size: 18px;
+            background: #ff4e50;
+            color: white;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            font-family: 'Quicksand', sans-serif;
+            box-shadow: 0 0 20px #ff4e50;
+            animation: pulse 1.5s infinite;
+        }
+
+        button:hover {
+            background: #ff1e3c;
+            transform: scale(1.1);
+            box-shadow: 0 0 30px #ff1e3c;
+        }
+
+        /* Animations */
+        @keyframes zoomIn {
+            from {transform: scale(0); opacity: 0;}
+            to {transform: scale(1); opacity: 1;}
+        }
+
+        @keyframes pulse {
+            0% {transform: scale(1);}
+            50% {transform: scale(1.1);}
+            100% {transform: scale(1);}
+        }
+
+        @keyframes glowText {
+            from {text-shadow: 0 0 10px white;}
+            to {text-shadow: 0 0 25px pink;}
+        }
+
+        /* Floating hearts */
+        .heart {
+            position: absolute;
+            color: rgba(255,255,255,0.7);
+            animation: float 6s linear infinite;
+        }
+
+        @keyframes float {
+            from {transform: translateY(100vh);}
+            to {transform: translateY(-10vh);}
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="box">
+    <h1 style="color: #007BFF; background:none; -webkit-text-fill-color:#007BFF:font-weight:bold;">
+Ready for Your Surprise..? 💖</h1>
+    <button onclick="nextPage()"><b>LET'S GO 💝</b></button>
+</div>
+
+<script>
+function nextPage() {
+    window.location.href = "page5.html"; // your ultimate surprise page
+}
+
+/* Floating hearts */
+for (let i = 0; i < 30; i++) {
+    let heart = document.createElement("div");
+    heart.innerHTML = "❤️";
+    heart.className = "heart";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (Math.random() * 20 + 15) + "px";
+    heart.style.animationDuration = (Math.random() * 3 + 3) + "s";
+    document.body.appendChild(heart);
+}
+</script>
+
+</body>
+</html>

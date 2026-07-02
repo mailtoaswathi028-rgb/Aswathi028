@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Countless Reasons Why I Adore You</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: radial-gradient(circle at top, #ffe6f0, #ffd6cc);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px;
+            position: relative;
+            min-height: 100vh;
+
+        }
+
+        h1 {
+            font-size: 45px;
+            color: #e91e63;
+            text-align: center;
+            margin-bottom: 30px;
+            font-weight: bold;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+ animation: fadeIn 2s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            grid-template-rows: 1fr 1fr;
+            gap: 20px;
+            width: 85%;
+            max-width: 1200px;
+animation: fadeIn 2s ease-in-out;
+        }
+
+        .rectangle {
+            border-radius: 20px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
+            position: relative;
+            z-index: 2;
+transition: transform 0.3s;
+        }
+ .rectangle:hover {
+            transform: scale(1.05);
+        }
+        .rectangle-left-top {
+            background: linear-gradient(135deg, #ff6f91, #ff9aa2);
+            height: 270px;
+        }
+
+        .rectangle-left-bottom {
+            background: linear-gradient(135deg, #ff7f50, #ffb347);
+            height: 270px;
+        }
+
+        .rectangle-right-top {
+            background: linear-gradient(135deg, #6a5acd, #8470ff);
+            height: 140px;
+        }
+
+        .line1 {
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        .line2 {
+            font-size: 16px;
+            margin-top: 10px;
+        }
+
+        /* 🔥 BUTTON NEAR RECTANGLES */
+        .journey-btn {
+            margin-top: 20px; /* reduced gap */
+            padding: 15px 35px;
+            font-size: 18px;
+            background: linear-gradient(135deg, #ff4081, #ff80ab);
+            color: white;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            transition: 0.3s;
+            z-index: 5;
+        }
+
+        .journey-btn:hover {
+            transform: scale(1.08);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+        }
+.heart {
+            position: absolute;
+            font-size: 20px;
+            color: #ff4081;
+            animation: floatUp linear infinite;
+        }
+        /* Floating hearts */
+        .heart {
+            position: absolute;
+            font-size: 24px;
+            color: #ff4081;
+            opacity: 0.7;
+            animation: floatUp linear infinite;
+            z-index: 1;
+        }
+
+        @keyframes floatUp {
+            0% { transform: translateY(100vh); opacity: 0; }
+            10% { opacity: 1; }
+            100% { transform: translateY(-50px); opacity: 0; }
+        }
+ .sparkle {
+            position: absolute;
+            font-size: 14px;
+            color: #fff;
+            animation: sparkle 2s linear infinite;
+        }
+
+        @keyframes sparkle {
+            0% { opacity: 0; transform: scale(0); }
+            50% { opacity: 1; transform: scale(1.2); }
+            100% { opacity: 0; transform: scale(0); }
+        }
+
+        /* 🎉 Confetti */
+        .confetti {
+            position: absolute;
+            width: 8px;
+            height: 8px;
+            background: red;
+            animation: fall 3s linear forwards;
+        }
+
+        @keyframes fall {
+            0% { transform: translateY(-10px) rotate(0); }
+            100% { transform: translateY(100vh) rotate(360deg); }
+        }
+
+
+    </style>
+</head>
+<body>
+
+    <h1>Countless Reasons Why I Adore You</h1>
+
+    <div class="grid-container">
+        <div class="rectangle rectangle-left-top">
+            <div class="line1">My Favorite💖</div>
+            <div class="line2">
+                Favorite name to appear on my phone screen💕<br>
+                My Favorite voice to hear at 2AM..! The Favorite hand i want to hold on every crowd.. <br>The Favorite kind of chaos i never want to escape.. You're my favorite Hello💖You are the place my thoughts go to rest💝
+
+            </div>
+        </div>
+
+        <div class="rectangle rectangle-left-bottom">
+            <div class="line1">My Soul</div>
+            <div class="line2">
+                You're my first thought in the morning<br>
+                and last wish at night...!<br>
+Thank You for being the Most Beautiful Part of My Life 💝
+            </div>
+        </div>
+
+        <div class="rectangle rectangle-right-top">
+            <div class="line1">You completes me..!</div>
+            <div class="line2">
+               This Mahn doesn't just make me feel complete.. He completes me..! My surname..My  Dearest Friend, Lover,<br>
+                Mentor,Travelmate,Comforter,Coffee Maker, My always and Forever💕
+            </div>
+        </div>
+    </div>
+
+    <button class="journey-btn" onclick="goToJourney()">
+    REMEMBER OUR JOURNEY 💖
+</button>
+
+<script>
+function goToJourney() {
+    window.location.href = "page7.html";
+}
+</script>
+</body>
+</html>    
